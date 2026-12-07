@@ -14,7 +14,7 @@ sources: []
 
 - [Come funziona questa wiki](README.md) — schema: livelli, operazioni (ingest, query, lint), convenzioni.
 - [Finance Bot in una pagina](overview.md) — cos'è, perché, come è fatto, dove siamo.
-- [Stato attuale](status.md) — fotografia di oggi e «Per riprendere».
+- [Stato attuale](status.md) — riconciliazione conclusa, versione verificata e «Per riprendere».
 - [Glossario](glossary.md) — le parole del progetto.
 - [Registro](log.md) — cosa è cambiato, in ordine di tempo.
 

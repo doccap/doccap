@@ -13,12 +13,14 @@ sources: []
 ## Fasi
 
 1. Completato sul branch: CLI, confronto cronologico e avvio paper.
-2. In corso: riconciliazione con il lavoro locale.
+2. Completato: Antonio conferma che la cartella locale era un segnaposto senza codice.
 3. Da verificare: stabilità del risultato su periodi distinti e costi diversi.
 
-## Idee
+## Obiettivo confermato da Antonio
 
-(Da raccogliere.)
+Arrivare al trading con denaro reale. Il prototipo attuale rimane esclusivamente un simulatore.
+
+Prima di implementare l'esecuzione reale: definire exchange, coppia, capitale massimo e limite di perdita con Antonio. Poi progettare autenticazione senza prelievi, gestione ordini e duplicati, limiti di esposizione, arresto, riconciliazione di saldi/ordini e recupero dopo interruzioni. Verificare tali controlli in un ambiente di prova prima di abilitare ordini reali. I test del simulatore non dimostrano redditività. Nessuna autorizzazione a piazzare ordini è stata data.
 
 ## Collegamenti
 

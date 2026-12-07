@@ -22,3 +22,9 @@ Ingeriti i risultati del primo backtest, i comandi operativi e lo stato della ri
 
 Documentati worktree, 8 test, generatore sintetico, costi, causalità e prova paper con `--once`.
 Cartella locale vuota: confronto sospeso in attesa del percorso. Scheda Notion esistente aggiornata con questo limite.
+
+## [2026-12-07] ingest | Riconciliazione conclusa dopo il chiarimento di Antonio
+
+La cartella locale era un segnaposto senza codice. Rimosso il blocco da stato e insidie; conservato il precedente handoff. Allineati PR, scheda Notion e memoria comune. Nessuna modifica alla simulazione.
+
+Obiettivo successivo confermato da Antonio: trading con denaro reale. Aggiornata la roadmap con i dati mancanti e i componenti ancora assenti; nessun ordine autorizzato o inviato.

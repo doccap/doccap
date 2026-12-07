@@ -16,6 +16,10 @@ sources: []
 
 - Verifica isolata dalla testa `f429ec9`: 8 test, backtest sintetico con parità completa a soglia zero, costi e causalità verificati; primo record pubblico Kraken con arresto `--once`. Percorso locale vuoto: confronto sospeso in attesa del percorso corretto.
 
+- Chiarimento di Antonio: la cartella locale era solo un segnaposto, nessun lavoro non pushato. Riconciliazione conclusa senza copie né conflitti; PR pronta per la sua revisione, merge a suo carico.
+
+- Antonio conferma come obiettivo il trading con denaro reale; richiesti exchange, coppia, capitale massimo e limite di perdita. Il prototipo resta in simulazione.
+
 ## Collegamenti
 
 [Incidenti](incidents.md) · [Decisioni](../concepts/decisions.md)
