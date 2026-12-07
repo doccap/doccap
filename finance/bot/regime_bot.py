@@ -171,6 +171,8 @@ def paper(args):
         print(json.dumps(dict(candela_utc=datetime.fromtimestamp(last, timezone.utc).isoformat(),
                               regime=NAMES[p.argmax()], probabilita=round(float(p.max()), 4),
                               prezzo_simulato=current.close, **account.summary(current.close))), flush=True)
+        if args.once:
+            return
         while True:
             time.sleep(args.poll)
             try:
@@ -196,6 +198,7 @@ def main():
     live.add_argument("--pair", default="XBTUSD")
     live.add_argument("--interval", type=int, default=15, choices=[1, 5, 15, 30, 60, 240, 1440])
     live.add_argument("--poll", type=int, default=15)
+    live.add_argument("--once", action="store_true", help="Termina dopo il primo record simulato.")
     for mode in (back, live):
         mode.add_argument("--threshold", type=float, default=0.8)
         mode.add_argument("--capital", type=float, default=250)

@@ -21,6 +21,8 @@ Il comando backtest legge CSV a intervallo fisso. Il comando paper legge candele
 | Modello | NumPy | Emissioni gaussiane fisse, transizioni stimate sul training e filtro causale |
 | Portafoglio | Python | Saldo liquido o posizione lunga, costi per lato |
 
+Verifiche: `tests/test_regime_bot.py` copre causalità, parità a soglia zero, costi, CLI e feed simulato. `scripts.sample_prices` genera 600 candele sintetiche esportabili in CSV. Le dipendenze verificate sono fissate in `requirements.txt` e `requirements-dev.txt`.
+
 ## Dati
 
 Le righe contengono timestamp Unix in secondi, apertura e chiusura. Lo stato paper resta in memoria.

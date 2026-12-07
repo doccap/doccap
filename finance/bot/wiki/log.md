@@ -17,3 +17,8 @@ Creata la wiki dallo standard di avvio del second brain; prima fonte: l'idea ini
 ## [2026-12-07] ingest | Prototipo e ripresa locale
 
 Ingeriti i risultati del primo backtest, i comandi operativi e lo stato della riconciliazione con la cartella locale.
+
+## [2026-12-07] ingest | Verifica isolata della PR e sorgente locale mancante
+
+Documentati worktree, 8 test, generatore sintetico, costi, causalità e prova paper con `--once`.
+Cartella locale vuota: confronto sospeso in attesa del percorso. Scheda Notion esistente aggiornata con questo limite.

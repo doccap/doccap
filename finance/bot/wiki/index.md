@@ -27,11 +27,12 @@ sources: []
 ## Tecnica
 
 - [Architettura](tech/architecture.md) — componenti, flussi, dati, servizi.
-- [Operazioni](tech/operations.md) — come si installa, si avvia, si pubblica.
+- [Operazioni](tech/operations.md) — installazione, avvio e verifiche riproducibili della simulazione.
 - [Insidie](tech/pitfalls.md) — errori già pagati.
 
 ## Storia
 
+- [Handoff precedenti](history/handoffs.md) — istruzioni di ripresa superate.
 - [Cronologia](history/timeline.md) — giorno per giorno.
 - [Incidenti](history/incidents.md) — cosa è andato storto e perché.
 
