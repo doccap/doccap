@@ -20,7 +20,7 @@ sources: []
 
 ## Per riprendere
 
-1. Obiettivo di Antonio: trading con denaro reale. Attendere exchange, coppia, capitale massimo e limite di perdita prima di progettare l’esecuzione reale; la CLI corrente simula soltanto.
+1. Obiettivo di Antonio: trading con denaro reale. Budget iniziale 5 EUR, rilevazioni a 7/14/21/30 giorni; eventuali aumenti 50/500 EUR da riesaminare, mai automatici. Candidato Kraken BTC/EUR; da confermare conto, limite di perdita e macchina sempre accesa. La CLI corrente simula soltanto.
 2. PR #10 pronta per la revisione di Antonio; merge riservato a lui.
 3. Per la validazione estesa vedere la [roadmap](concepts/roadmap.md).
 

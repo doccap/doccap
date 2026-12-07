@@ -20,6 +20,8 @@ sources: []
 
 - Antonio conferma come obiettivo il trading con denaro reale; richiesti exchange, coppia, capitale massimo e limite di perdita. Il prototipo resta in simulazione.
 
+- Antonio fissa il pilot a 5 EUR e osservazioni a 7/14/21/30 giorni; ipotizza aumenti a 50 e 500 EUR dopo valutazione dei risultati. Nessun aumento automatico autorizzato.
+
 ## Collegamenti
 
 [Incidenti](incidents.md) · [Decisioni](../concepts/decisions.md)
